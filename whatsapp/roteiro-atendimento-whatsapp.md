@@ -1,114 +1,133 @@
 # WhatsApp Business · Roteiro de atendimento e funil
 
-Casal das Cifra$$ · rascunho para aprovação de Thalita e Bruna (30/11/2026)
+Casal das Cifra$$ · versão 2 (30/11/2026), montada a partir do Drive (DONA LAB · Planejamento Nov 2026 – Jan 2027):
+"Tabela de preços e funil", "Guia comercial · Preços, funil e conversa inicial" e roteiros dos encontros.
 
-Nada aqui é enviado antes da aprovação de vocês. Os itens entre colchetes `[ ]` precisam ser preenchidos por vocês.
+Número: +55 64 99963-7532 (WhatsApp Business + Bird, em coexistência).
 
 ---
 
 ## 0. Regras fixas do canal
 
-1. **Nunca** sugerir produto, investimento ou alocação no automático. O bot acolhe, explica e agenda.
-2. **Dados mínimos**: o bot pergunta só o primeiro nome e o tipo de atendimento. Nada de valores, dívidas ou renda por escrito no primeiro contato.
-3. **Consentimento LGPD** antes de qualquer lembrete. Quem não aceitar recebe só as respostas que pediu.
-4. **Teto de 2 mensagens por semana por cliente** que tenham sido iniciadas por nós (vale para lembretes).
-5. **Saída para uma pessoa** sempre disponível: a palavra "atendente" ou o botão "Falar com a Thalita ou a Bruna" para o bot e avisa vocês.
-6. Fora do horário `[seg a sex, 9h às 18h]`, o bot avisa quando vocês voltam.
+1. **Ninguém recebe preço antes da conversa inicial** (regra do funil). Se perguntarem direto, usar a resposta-padrão da seção 3.
+2. **Nunca** indicar produto de investimento, vender seguro, fazer peça jurídica, IR ou negociação com credores. Quando o caso pede, encaminhamos a advogado, contador ou corretor independente.
+3. **Dados mínimos** por mensagem: primeiro nome, sozinho(a) ou em casal, tema. Nada de saldo, dívida ou renda por escrito.
+4. **Consentimento** antes de qualquer lembrete. Quem escrever **SAIR** para de receber (já configurado na Bird); **VOLTAR** reativa.
+5. Teto de **2 mensagens por semana** para clientes ativos. Para interessados, vale o ritmo do funil (dias 2, 5 e 10 após o orçamento).
+6. Primeira resposta em até **2 horas úteis**.
+7. Nome sempre **Casal das Cifra$$**.
 
 ---
 
-## 1. Boas-vindas e triagem
+## 1. Os três serviços (todos sozinho ou em casal)
 
-Dispara quando alguém manda a primeira mensagem (ou depois de 30 dias sem conversa).
+| Serviço | Para quem diz que... | Quem atende | Individual | Casal |
+|---|---|---|---|---|
+| Conversa inicial (30 a 40 min) | qualquer tema | quem recebeu o contato | Gratuita | Gratuita |
+| **01 Planejamento e gestão financeira** | não sabe para onde vai o dinheiro, vive no limite, tem dívidas, quer organizar a vida a dois, é autônomo(a) | **Thalita** | R$ 2.700 | R$ 3.500 |
+| **02 Investimento com critério** | tem dinheiro parado ou investido e não sabe se está certo | **Thalita** | R$ 3.200 | R$ 4.200 |
+| **03 Proteção e Legado Financeiro** | teme deixar a família desprotegida, seguros, aposentadoria, sucessão, deixar tudo encontrável | **Bruna** | R$ 3.200 | R$ 4.200 |
+| Trilha completa (3 jornadas, 18 sessões em 12 meses) | mais de uma demanda | as duas | R$ 7.800 | R$ 10.100 |
+| Sessão avulsa (50 min) | só uma dúvida pontual | Thalita ou Bruna | R$ 350 | R$ 450 |
 
-**Mensagem 1**
+Cada jornada: 6 sessões de 50 minutos e 6 meses de acompanhamento.
+Pagamento: Pix à vista com 3% de desconto; boleto ou cartão em até 6x sem juros (12x na trilha).
+Acompanhamento mensal depois da jornada: Essencial R$ 300 (casal R$ 390) ou Premium R$ 500 (casal R$ 650).
+
+> Atenção: o Guia comercial diz que o 02 fica com "quem fez a conversa inicial (Bruna ou Thalita)". Neste roteiro segui a orientação mais recente de vocês: **investimentos vão para a Thalita**. Se quiserem voltar à regra do Guia, é só trocar a etiqueta.
+
+---
+
+## 2. Triagem (boas-vindas)
+
+**Mensagem de saudação** (enviada sozinha na primeira mensagem ou após 14 dias sem conversa):
 
 > Oi! Que bom ter você por aqui. 💛
-> Aqui é o Casal das Cifra$$, da Thalita e da Bruna. A gente ajuda pessoas e casais a organizarem a vida financeira olhando também para a relação com o dinheiro.
+> Aqui é o Casal das Cifra$$, da Thalita e da Bruna. Ajudamos pessoas e casais a organizar, investir com critério e proteger o próprio dinheiro, com cuidado e sem julgamento.
 >
-> Para eu te direcionar melhor, me conta: o atendimento seria para quem?
+> Para te direcionar para quem cuida do seu tema, me conta em uma mensagem:
+> 1️⃣ É para você sozinho(a) ou em casal?
+> 2️⃣ Qual destes temas é o seu momento?
+> **A** Organizar o dinheiro, dívidas ou finanças de autônomo
+> **B** Investimentos
+> **C** Proteção da família, seguros, aposentadoria ou sucessão
+> **D** Ainda não sei, quero conversar
+>
+> Pode responder assim: "casal, A". Respondemos em até 2 horas úteis.
 
-Botões:
-- `Para nós dois (casal)`
-- `Só para mim`
-- `Para o meu negócio`
+**Para quem vai a conversa**
 
-**Mensagem 2** (depois do botão)
+| Resposta | Etiqueta no app | Quem responde |
+|---|---|---|
+| A | 🟢 Thalita · Planejamento | Thalita |
+| B | 🟢 Thalita · Investimentos | Thalita |
+| C | 🟣 Bruna · Proteção e Legado | Bruna |
+| D ou mais de um tema | 🟡 Triagem · as duas | quem estiver disponível primeiro, e depois quem fez a conversa inicial segue o cliente até o fim |
 
-> Obrigada! E o que mais pesa hoje? Pode escolher o que mais se parece com o seu momento.
-
-Lista:
-- Dinheiro some e não sei para onde
-- Dívidas ou atraso de contas
-- Brigas ou silêncio sobre dinheiro
-- Quero planejar um objetivo (casa, filhos, viagem)
-- Ansiedade quando o assunto é dinheiro
-- Organizar as finanças do meu trabalho autônomo
-- Outro assunto
-
-**Mensagem 3**
-
-> Faz muito sentido você buscar ajuda com isso, e você não está sozinha(o) nessa.
-> Como prefere seguir?
-
-Botões:
-- `Entender como funciona`
-- `Agendar conversa inicial`
-- `Falar com a Thalita ou a Bruna`
-
-O que fica registrado (com o consentimento): primeiro nome, tipo (casal, individual ou negócio), dor principal e data do contato. Esses dados alimentam o pré-cadastro na Gestão.
+Etiquetas extras para o funil: `Conversa agendada`, `Orçamento enviado`, `Cliente ativo`, `Em espera`.
 
 ---
 
-## 2. Respostas automáticas (perguntas frequentes)
+## 3. Respostas rápidas (atalhos no app)
 
-| Pergunta | Resposta |
-|---|---|
-| **Como funciona?** | O acompanhamento é em `[nº]` encontros online de `[duração]`. No primeiro a gente entende sua história com o dinheiro e o momento atual; depois montamos juntas(os) o plano e acompanhamos até ele virar hábito. Você também ganha acesso à nossa plataforma, onde registra gastos, metas e lembretes. |
-| **Quanto custa?** | `[valores: sessão avulsa / pacote / programa]`. Formas de pagamento: `[Pix, cartão em até Nx]`. Se quiser, te explico qual formato combina mais com o seu momento. |
-| **Como é a primeira sessão?** | É uma conversa de `[duração]`, online, sem julgamento. Você não precisa levar planilha nem extrato: só vontade de olhar para o assunto. Ao final, você sai sabendo os próximos passos. |
-| **Vocês indicam investimento?** | Nosso foco é organização, planejamento e comportamento financeiro. Recomendações de investimento não são feitas por mensagem automática; esse tema é tratado com cuidado, dentro do acompanhamento. |
-| **Atendem casal e individual?** | Sim, os dois, e também autônomos que querem separar o dinheiro da casa do dinheiro do trabalho. |
-| **É online?** | Sim, por videochamada. `[Atendimento presencial? onde?]` |
+Digitar `/` e o atalho no WhatsApp Business.
 
-Se a pessoa escrever algo que o bot não reconhece, ele **não improvisa**: responde "Vou passar sua mensagem para a Thalita ou a Bruna, e elas te respondem em breve" e avisa vocês.
+**/conversa** (etapa 1 do funil)
+> Olá, [nome]! Aqui é a [Thalita/Bruna], do Casal das Cifra$$. Que bom receber sua mensagem. Trabalhamos com organização, decisão e acompanhamento do seu dinheiro, com cuidado e sem julgamento. Para eu entender o que você precisa, temos uma conversa inicial de 30 minutos, sem custo. Qual destes horários fica melhor? [horários ou link de agendamento]
+
+**/comofunciona**
+> Temos três caminhos, e todos podem ser feitos sozinho(a) ou em casal: 01 Planejamento e gestão financeira, 02 Investimento com critério e 03 Proteção e Legado Financeiro. Cada um tem 6 sessões de 50 minutos e 6 meses de acompanhamento, e em cada sessão você sai com a coisa feita, não só com tarefa anotada. Tudo começa com uma conversa inicial gratuita de 30 minutos, em que a gente te escuta e diz com honestidade se fazemos sentido para você.
+
+**/valores** (só quando perguntarem direto)
+> Depende do caminho que fizer sentido para você. Hoje as jornadas ficam entre R$ 2.700 e R$ 3.200 (individual), com condição própria para casal, e no orçamento eu detalho o que é o seu. Ele sai em até 24 horas depois da conversa inicial, que é gratuita.
+
+**/investimento**
+> A gente ensina e te ajuda a decidir com critério, mas não indica produto de investimento nem vende seguro. Se você ainda não tem reserva, o caminho começa pela organização, porque sem reserva não se assume risco.
+
+**/limites**
+> Para ficar combinado: nós ensinamos, organizamos e acompanhamos, mas não indicamos produto de investimento, não vendemos seguro e não fazemos peça jurídica, imposto de renda nem negociação com credores. Quando o caso pede um advogado, contador ou corretor independente, a gente encaminha.
+
+**/orcamento** (etapa 3, até 24h após a conversa)
+> [Nome], foi um prazer conversar com você. Pelo que você me contou ([demanda em uma frase]), o caminho que faz mais sentido é [produto], [individual/em casal]. São 6 sessões de 50 minutos e 6 meses de acompanhamento, e você sai com [entregáveis]. O investimento é R$ [valor]: Pix à vista com 3% de desconto, ou em até 6x no boleto ou no cartão. A proposta vale até [data]. Se quiser, a gente ajusta alguma coisa. Posso enviar o contrato?
+
+**/duvida** (dia 2 após o orçamento)
+> Oi, [nome]! Ficou alguma dúvida sobre a proposta? Se quiser, separo 10 minutos para a gente esclarecer.
+
+**/validade** (dia 5)
+> [Nome], passando para lembrar que a sua proposta vale até [data]. O que falta para você decidir? Posso ajudar com alguma informação?
+
+**/espera** (dia 10)
+> [Nome], vou deixar sua proposta em espera para não te pressionar. Quando fizer sentido, é só me chamar e retomamos de onde paramos. Se quiser me contar o que pesou na decisão, ajuda a gente a melhorar. Um abraço!
+
+**/lembretes** (no agendamento, pede o consentimento)
+> Posso te mandar lembretes das sessões por aqui? Você pode cancelar quando quiser, é só escrever SAIR.
 
 ---
 
-## 3. Agendamento
+## 4. Mensagem de ausência
 
-> Ótimo! Para agendar sua conversa inicial, escolha um horário aqui: `[link de agendamento ou "me diga 2 opções de dia e horário"]`.
-> Antes, uma pergunta rápida: posso te mandar lembretes das sessões por aqui? Você pode cancelar quando quiser, é só escrever SAIR.
+Fora do horário `[seg a sex, 9h às 18h, a confirmar]`:
 
-Botões: `Pode sim` · `Prefiro não`
-
-A resposta fica salva como o consentimento LGPD do cliente.
+> Oi! Recebemos sua mensagem 💛 Agora estamos fora do horário de atendimento, mas a Thalita ou a Bruna te responde no próximo dia útil. Se puder, já conta: é para você sozinho(a) ou em casal, e qual o tema (organizar, investir ou proteger)?
 
 ---
 
-## 4. Lembrete 24h antes da sessão
+## 5. Lembretes de sessão
 
-**Fonte:** o Google Agenda da conta. É nele que a aba "Agenda & Drive" do `gestao.html` cria os atendimentos.
-**Como roda:** uma tarefa agendada, todo dia às `[18h]`, olha as sessões do dia seguinte e envia o lembrete só para quem deu consentimento.
+Os roteiros das sessões preveem lembrete **48 horas e 3 horas antes**. O modelo enviado à Meta hoje foi o de 24h ("amanhã"). Quando a Meta responder, ajusto para um modelo único que serve aos dois horários:
 
-Como o lembrete sai fora da janela de 24h de conversa, ele precisa ser um **modelo aprovado pela Meta** (categoria Utilidade):
-
-**Modelo `lembrete_sessao_24h` (pt_BR)**
-
-> Oi, {{1}}! Passando para lembrar do nosso encontro amanhã, {{2}}, às {{3}}.
-> Link da sala: {{4}}
+> Oi, {{nome}}! Passando para lembrar do nosso encontro {{quando}}, às {{hora}}.
+> Link da sala: {{link_sala}}
 > Se precisar remarcar, é só responder esta mensagem.
-> Casal das Cifra$$
+> Casal das Cifra$$ · [Confirmo presença] [Preciso remarcar]
 
-Botões de resposta rápida: `Confirmo presença` · `Preciso remarcar`
-
-- "Preciso remarcar" avisa vocês e não remarca sozinho.
-- Para não duplicar com os rascunhos de e-mail que já existem, o lembrete por WhatsApp vale **só para clientes cujo canal na Ficha de automação seja WhatsApp**.
+Fonte: Google Agenda da conta. Só recebe quem deu consentimento e tem WhatsApp como canal na Ficha de automação.
 
 ---
 
-## 5. Decisões pendentes
+## 6. O que falta
 
-1. Preencher os `[ ]`: valores, formato, duração, horário de atendimento e link de agendamento.
-2. Escolher quem responde quando o bot passa a conversa adiante: Thalita, Bruna ou as duas.
-3. Aprovar o tom (acolhedor, como está) ou pedir algo mais direto.
+1. Horário de atendimento (para a mensagem de ausência).
+2. Link de agendamento da conversa inicial, ou se vocês preferem oferecer horários à mão.
+3. Atendimento só online ou também presencial em Itumbiara/GO.
+4. Confirmar que investimentos ficam com a Thalita (o Guia comercial diz "quem fez a conversa inicial").
