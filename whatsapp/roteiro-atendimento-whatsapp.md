@@ -23,7 +23,7 @@ Número: +55 64 99963-7532 (WhatsApp Business + Bird, em coexistência).
 
 | Serviço | Para quem diz que... | Quem atende | Individual | Casal |
 |---|---|---|---|---|
-| Conversa inicial (30 a 40 min) | qualquer tema | quem recebeu o contato | Gratuita | Gratuita |
+| Conversa inicial (30 a 40 min, online) | qualquer tema | Thalita **ou** Bruna, quem tiver o horário livre | Gratuita | Gratuita |
 | **01 Planejamento e gestão financeira** | não sabe para onde vai o dinheiro, vive no limite, tem dívidas, quer organizar a vida a dois, é autônomo(a) | **Thalita** | R$ 2.700 | R$ 3.500 |
 | **02 Investimento com critério** | tem dinheiro parado ou investido e não sabe se está certo | **Thalita** | R$ 3.200 | R$ 4.200 |
 | **03 Proteção e Legado Financeiro** | teme deixar a família desprotegida, seguros, aposentadoria, sucessão, deixar tudo encontrável | **Bruna** | R$ 3.200 | R$ 4.200 |
@@ -62,7 +62,9 @@ Acompanhamento mensal depois da jornada: Essencial R$ 300 (casal R$ 390) ou Prem
 | A | 🟢 Thalita · Planejamento | Thalita |
 | B | 🟢 Thalita · Investimentos | Thalita |
 | C | 🟣 Bruna · Proteção e Legado | Bruna |
-| D ou mais de um tema | 🟡 Triagem · as duas | quem estiver disponível primeiro, e depois quem fez a conversa inicial segue o cliente até o fim |
+| D ou mais de um tema | 🟡 Triagem · as duas | quem estiver disponível primeiro |
+
+A **conversa inicial pode ser feita por qualquer uma das duas**. Depois dela, a jornada fica com a responsável pelo serviço (01 e 02 Thalita, 03 Bruna).
 
 Etiquetas extras para o funil: `Conversa agendada`, `Orçamento enviado`, `Cliente ativo`, `Em espera`.
 
@@ -73,10 +75,10 @@ Etiquetas extras para o funil: `Conversa agendada`, `Orçamento enviado`, `Clien
 Digitar `/` e o atalho no WhatsApp Business.
 
 **/conversa** (etapa 1 do funil)
-> Olá, [nome]! Aqui é a [Thalita/Bruna], do Casal das Cifra$$. Que bom receber sua mensagem. Trabalhamos com organização, decisão e acompanhamento do seu dinheiro, com cuidado e sem julgamento. Para eu entender o que você precisa, temos uma conversa inicial de 30 minutos, sem custo. Qual destes horários fica melhor? [horários ou link de agendamento]
+> Olá, [nome]! Aqui é a [Thalita/Bruna], do Casal das Cifra$$. Que bom receber sua mensagem. Trabalhamos com organização, decisão e acompanhamento do seu dinheiro, com cuidado e sem julgamento. Para eu entender o que você precisa, temos uma conversa inicial de 30 minutos, sem custo. Escolha o melhor horário aqui: [link da agenda de agendamentos do Google Agenda]. A conversa é online, por videochamada.
 
 **/comofunciona**
-> Temos três caminhos, e todos podem ser feitos sozinho(a) ou em casal: 01 Planejamento e gestão financeira, 02 Investimento com critério e 03 Proteção e Legado Financeiro. Cada um tem 6 sessões de 50 minutos e 6 meses de acompanhamento, e em cada sessão você sai com a coisa feita, não só com tarefa anotada. Tudo começa com uma conversa inicial gratuita de 30 minutos, em que a gente te escuta e diz com honestidade se fazemos sentido para você.
+> Temos três caminhos, e todos podem ser feitos sozinho(a) ou em casal: 01 Planejamento e gestão financeira, 02 Investimento com critério e 03 Proteção e Legado Financeiro. Cada um tem 6 sessões de 50 minutos e 6 meses de acompanhamento, e em cada sessão você sai com a coisa feita, não só com tarefa anotada. Todo o atendimento é online, por videochamada. Tudo começa com uma conversa inicial gratuita de 30 minutos, em que a gente te escuta e diz com honestidade se fazemos sentido para você.
 
 **/valores** (só quando perguntarem direto)
 > Depende do caminho que fizer sentido para você. Hoje as jornadas ficam entre R$ 2.700 e R$ 3.200 (individual), com condição própria para casal, e no orçamento eu detalho o que é o seu. Ele sai em até 24 horas depois da conversa inicial, que é gratuita.
@@ -106,9 +108,9 @@ Digitar `/` e o atalho no WhatsApp Business.
 
 ## 4. Mensagem de ausência
 
-Fora do horário `[seg a sex, 9h às 18h, a confirmar]`:
+Das **18h às 7h59** (configurar no app o horário comercial das **8h às 18h**):
 
-> Oi! Recebemos sua mensagem 💛 Agora estamos fora do horário de atendimento, mas a Thalita ou a Bruna te responde no próximo dia útil. Se puder, já conta: é para você sozinho(a) ou em casal, e qual o tema (organizar, investir ou proteger)?
+> Oi! Recebemos sua mensagem 💛 Agora estamos fora do horário de atendimento, e a Thalita ou a Bruna te responde a partir das 8h. Se puder, já conta: é para você sozinho(a) ou em casal, e qual o tema (organizar, investir ou proteger)?
 
 ---
 
@@ -125,9 +127,18 @@ Fonte: Google Agenda da conta. Só recebe quem deu consentimento e tem WhatsApp 
 
 ---
 
-## 6. O que falta
+## 6. Agendamento pela agenda de vocês
 
-1. Horário de atendimento (para a mensagem de ausência).
-2. Link de agendamento da conversa inicial, ou se vocês preferem oferecer horários à mão.
-3. Atendimento só online ou também presencial em Itumbiara/GO.
-4. Confirmar que investimentos ficam com a Thalita (o Guia comercial diz "quem fez a conversa inicial").
+Atendimento **só online**. Os horários oferecidos são os da agenda da conta (o mesmo Google Agenda que a aba "Agenda & Drive" da Gestão usa):
+
+1. No Google Agenda (computador): **Criar → Agenda de agendamentos**.
+2. Título: "Conversa inicial · Casal das Cifra$$"; duração **30 minutos**; disponibilidade: os blocos livres de vocês entre 8h e 18h.
+3. Marque **Verificar disponibilidade na agenda** (assim um horário ocupado não aparece) e **Google Meet** como local.
+4. Em "Formulário de reserva", peça só nome, e-mail e "sozinho(a) ou em casal".
+5. Copie o link da página de agendamento e me mande: ele entra no atalho `/conversa`.
+
+## 7. O que falta
+
+1. O link da página de agendamento (passo 6).
+2. Fim de semana: a mensagem de ausência vale o sábado e o domingo inteiros?
+3. Confirmar que investimentos ficam com a Thalita (o Guia comercial diz "quem fez a conversa inicial").
