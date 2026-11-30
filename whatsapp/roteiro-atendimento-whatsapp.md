@@ -54,6 +54,7 @@ Acompanhamento mensal depois da jornada: Essencial R$ 300 (casal R$ 390) ou Prem
 > **D** Ainda não sei, quero conversar
 >
 > Pode responder assim: "casal, A". Respondemos em até 2 horas úteis.
+> Se preferir, já pode marcar sua conversa inicial gratuita (30 min, online): https://calendar.app.google/a26YhQc7vyRf86KT9
 
 **Para quem vai a conversa**
 
@@ -75,7 +76,7 @@ Etiquetas extras para o funil: `Conversa agendada`, `Orçamento enviado`, `Clien
 Digitar `/` e o atalho no WhatsApp Business.
 
 **/conversa** (etapa 1 do funil)
-> Olá, [nome]! Aqui é a [Thalita/Bruna], do Casal das Cifra$$. Que bom receber sua mensagem. Trabalhamos com organização, decisão e acompanhamento do seu dinheiro, com cuidado e sem julgamento. Para eu entender o que você precisa, temos uma conversa inicial de 30 minutos, sem custo. Escolha o melhor horário aqui: [link da agenda de agendamentos do Google Agenda]. A conversa é online, por videochamada.
+> Olá, [nome]! Aqui é a [Thalita/Bruna], do Casal das Cifra$$. Que bom receber sua mensagem. Trabalhamos com organização, decisão e acompanhamento do seu dinheiro, com cuidado e sem julgamento. Para eu entender o que você precisa, temos uma conversa inicial de 30 minutos, sem custo. Escolha o melhor horário aqui: https://calendar.app.google/a26YhQc7vyRf86KT9 A conversa é online, por videochamada.
 
 **/comofunciona**
 > Temos três caminhos, e todos podem ser feitos sozinho(a) ou em casal: 01 Planejamento e gestão financeira, 02 Investimento com critério e 03 Proteção e Legado Financeiro. Cada um tem 6 sessões de 50 minutos e 6 meses de acompanhamento, e em cada sessão você sai com a coisa feita, não só com tarefa anotada. Todo o atendimento é online, por videochamada. Tudo começa com uma conversa inicial gratuita de 30 minutos, em que a gente te escuta e diz com honestidade se fazemos sentido para você.
@@ -100,6 +101,9 @@ Digitar `/` e o atalho no WhatsApp Business.
 
 **/espera** (dia 10)
 > [Nome], vou deixar sua proposta em espera para não te pressionar. Quando fizer sentido, é só me chamar e retomamos de onde paramos. Se quiser me contar o que pesou na decisão, ajuda a gente a melhorar. Um abraço!
+
+**/agendar** (clientes que já contrataram, para marcar as sessões)
+> Oi, [nome]! Para marcar a sua próxima sessão, é só escolher o horário que fica melhor aqui: https://calendar.app.google/owvGqmbanyeJxbsZ8. O encontro é online, e o link da sala chega junto com a confirmação.
 
 **/lembretes** (no agendamento, pede o consentimento)
 > Posso te mandar lembretes das sessões por aqui? Você pode cancelar quando quiser, é só escrever SAIR.
@@ -127,16 +131,16 @@ Fonte: Google Agenda da conta. Só recebe quem deu consentimento e tem WhatsApp 
 
 ---
 
-## 6. Agendamento pela agenda de vocês
+## 6. Links de agendamento (Google Agenda, só online)
 
-Atendimento **só online**. Os horários oferecidos são os da agenda da conta (o mesmo Google Agenda que a aba "Agenda & Drive" da Gestão usa):
+| Para quê | Link | Onde aparece |
+|---|---|---|
+| Conversa inicial gratuita (bate-papo) | https://calendar.app.google/a26YhQc7vyRf86KT9 | saudação, `/conversa` |
+| Sessões de quem já é cliente | https://calendar.app.google/owvGqmbanyeJxbsZ8 | `/agendar`, depois da contratação |
 
-1. No Google Agenda (computador): **Criar → Agenda de agendamentos**.
-2. Título: "Conversa inicial · Casal das Cifra$$"; duração **30 minutos**; disponibilidade: os blocos livres de vocês entre 8h e 18h.
-3. Marque **Verificar disponibilidade na agenda** (assim um horário ocupado não aparece) e **Google Meet** como local.
-4. Em "Formulário de reserva", peça só nome, e-mail e "sozinho(a) ou em casal".
-5. Copie o link da página de agendamento e me mande: ele entra no atalho `/conversa`.
+Os horários oferecidos são os livres da agenda da conta, já descontando compromissos.
 
 ## 7. O que falta
 
-1. O link da página de agendamento (seção 6).
+1. Configurar no app: saudação, ausência, respostas rápidas e etiquetas.
+2. Aprovação da Meta para o modelo de lembrete.
