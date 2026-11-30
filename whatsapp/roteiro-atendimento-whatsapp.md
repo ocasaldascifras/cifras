@@ -76,7 +76,8 @@ Etiquetas extras para o funil: `Conversa agendada`, `Orçamento enviado`, `Clien
 Digitar `/` e o atalho no WhatsApp Business.
 
 **/conversa** (etapa 1 do funil)
-> Olá, [nome]! Aqui é a [Thalita/Bruna], do Casal das Cifra$$. Que bom receber sua mensagem. Trabalhamos com organização, decisão e acompanhamento do seu dinheiro, com cuidado e sem julgamento. Para eu entender o que você precisa, temos uma conversa inicial de 30 minutos, sem custo. Escolha o melhor horário aqui: https://calendar.app.google/a26YhQc7vyRf86KT9 A conversa é online, por videochamada.
+> Olá, [nome]! Aqui é a [Thalita/Bruna], do Casal das Cifra$$. Que bom receber sua mensagem. Trabalhamos com organização, decisão e acompanhamento do seu dinheiro, com cuidado e sem julgamento. Para eu entender o que você precisa, temos uma conversa inicial de 30 minutos, sem custo. Escolha o melhor horário aqui: https://calendar.app.google/a26YhQc7vyRf86KT9
+> A conversa é online, por videochamada.
 
 **/comofunciona**
 > Temos três caminhos, e todos podem ser feitos sozinho(a) ou em casal: 01 Planejamento e gestão financeira, 02 Investimento com critério e 03 Proteção e Legado Financeiro. Cada um tem 6 sessões de 50 minutos e 6 meses de acompanhamento, e em cada sessão você sai com a coisa feita, não só com tarefa anotada. Todo o atendimento é online, por videochamada. Tudo começa com uma conversa inicial gratuita de 30 minutos, em que a gente te escuta e diz com honestidade se fazemos sentido para você.
@@ -103,7 +104,8 @@ Digitar `/` e o atalho no WhatsApp Business.
 > [Nome], vou deixar sua proposta em espera para não te pressionar. Quando fizer sentido, é só me chamar e retomamos de onde paramos. Se quiser me contar o que pesou na decisão, ajuda a gente a melhorar. Um abraço!
 
 **/agendar** (clientes que já contrataram, para marcar as sessões)
-> Oi, [nome]! Para marcar a sua próxima sessão, é só escolher o horário que fica melhor aqui: https://calendar.app.google/owvGqmbanyeJxbsZ8. O encontro é online, e o link da sala chega junto com a confirmação.
+> Oi, [nome]! Para marcar a sua próxima sessão, é só escolher o horário que fica melhor aqui: https://calendar.app.google/owvGqmbanyeJxbsZ8
+> O encontro é online, e o link da sala chega junto com a confirmação.
 
 **/lembretes** (no agendamento, pede o consentimento)
 > Posso te mandar lembretes das sessões por aqui? Você pode cancelar quando quiser, é só escrever SAIR.
