@@ -25,7 +25,7 @@ Número: +55 64 99963-7532 (WhatsApp Business + Bird, em coexistência).
 |---|---|---|---|---|
 | Conversa inicial (30 a 40 min, online) | qualquer tema | Thalita **ou** Bruna, quem tiver o horário livre | Gratuita | Gratuita |
 | **01 Planejamento e gestão financeira** | não sabe para onde vai o dinheiro, vive no limite, tem dívidas, quer organizar a vida a dois, é autônomo(a) | **Thalita** | R$ 2.700 | R$ 3.500 |
-| **02 Investimento com critério** | tem dinheiro parado ou investido e não sabe se está certo | **Thalita** | R$ 3.200 | R$ 4.200 |
+| **02 Investimento com critério** | tem dinheiro parado ou investido e não sabe se está certo | **quem fez a conversa inicial** (Thalita ou Bruna) | R$ 3.200 | R$ 4.200 |
 | **03 Proteção e Legado Financeiro** | teme deixar a família desprotegida, seguros, aposentadoria, sucessão, deixar tudo encontrável | **Bruna** | R$ 3.200 | R$ 4.200 |
 | Trilha completa (3 jornadas, 18 sessões em 12 meses) | mais de uma demanda | as duas | R$ 7.800 | R$ 10.100 |
 | Sessão avulsa (50 min) | só uma dúvida pontual | Thalita ou Bruna | R$ 350 | R$ 450 |
@@ -34,7 +34,7 @@ Cada jornada: 6 sessões de 50 minutos e 6 meses de acompanhamento.
 Pagamento: Pix à vista com 3% de desconto; boleto ou cartão em até 6x sem juros (12x na trilha).
 Acompanhamento mensal depois da jornada: Essencial R$ 300 (casal R$ 390) ou Premium R$ 500 (casal R$ 650).
 
-> Atenção: o Guia comercial diz que o 02 fica com "quem fez a conversa inicial (Bruna ou Thalita)". Neste roteiro segui a orientação mais recente de vocês: **investimentos vão para a Thalita**. Se quiserem voltar à regra do Guia, é só trocar a etiqueta.
+> Investimentos (02) seguem a regra do Guia comercial: fica com quem fez a conversa inicial.
 
 ---
 
@@ -60,11 +60,11 @@ Acompanhamento mensal depois da jornada: Essencial R$ 300 (casal R$ 390) ou Prem
 | Resposta | Etiqueta no app | Quem responde |
 |---|---|---|
 | A | 🟢 Thalita · Planejamento | Thalita |
-| B | 🟢 Thalita · Investimentos | Thalita |
+| B | 🔵 Investimentos · quem fez a conversa | a que fizer a conversa inicial segue com o cliente |
 | C | 🟣 Bruna · Proteção e Legado | Bruna |
 | D ou mais de um tema | 🟡 Triagem · as duas | quem estiver disponível primeiro |
 
-A **conversa inicial pode ser feita por qualquer uma das duas**. Depois dela, a jornada fica com a responsável pelo serviço (01 e 02 Thalita, 03 Bruna).
+A **conversa inicial pode ser feita por qualquer uma das duas**. Depois dela, a jornada fica com a responsável pelo serviço: 01 Thalita, 03 Bruna e 02 com quem fez a conversa inicial.
 
 Etiquetas extras para o funil: `Conversa agendada`, `Orçamento enviado`, `Cliente ativo`, `Em espera`.
 
@@ -108,9 +108,9 @@ Digitar `/` e o atalho no WhatsApp Business.
 
 ## 4. Mensagem de ausência
 
-Das **18h às 7h59** (configurar no app o horário comercial das **8h às 18h**):
+Das **18h às 7h59** nos dias úteis e **o sábado e o domingo inteiros** (no app: horário comercial de segunda a sexta, 8h às 18h; sábado e domingo fechados):
 
-> Oi! Recebemos sua mensagem 💛 Agora estamos fora do horário de atendimento, e a Thalita ou a Bruna te responde a partir das 8h. Se puder, já conta: é para você sozinho(a) ou em casal, e qual o tema (organizar, investir ou proteger)?
+> Oi! Recebemos sua mensagem 💛 Agora estamos fora do horário de atendimento, e a Thalita ou a Bruna te responde no próximo dia útil, a partir das 8h. Se puder, já conta: é para você sozinho(a) ou em casal, e qual o tema (organizar, investir ou proteger)?
 
 ---
 
@@ -139,6 +139,4 @@ Atendimento **só online**. Os horários oferecidos são os da agenda da conta (
 
 ## 7. O que falta
 
-1. O link da página de agendamento (passo 6).
-2. Fim de semana: a mensagem de ausência vale o sábado e o domingo inteiros?
-3. Confirmar que investimentos ficam com a Thalita (o Guia comercial diz "quem fez a conversa inicial").
+1. O link da página de agendamento (seção 6).
